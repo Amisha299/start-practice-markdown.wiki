@@ -1,5 +1,20 @@
 Welcome to the start-practice-markdown wiki
 
+[Heading 1](#Heading-1)
+
+[Heading 2  for start](#Heading-2-for-start)
+
+[Heading 3 for start](#Heading-3-for-start)
+
+
+# Heading 1
+
+# Heading 2  for start
+
+# Heading 3 for start
+
+
+
 
 [rbi](www.rbi.org.in)
 
